@@ -1,0 +1,7 @@
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\bin\Debug\IntroductoryWork.exe.config
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\bin\Debug\IntroductoryWork.exe
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\bin\Debug\IntroductoryWork.pdb
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\obj\Debug\IntroductoryWork.csproj.AssemblyReference.cache
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\obj\Debug\IntroductoryWork.csproj.CoreCompileInputs.cache
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\obj\Debug\IntroductoryWork.exe
+C:\Users\st310-11\Desktop\IntroductoryWork\IntroductoryWork\obj\Debug\IntroductoryWork.pdb
